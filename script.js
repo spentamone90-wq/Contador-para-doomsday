@@ -1,8 +1,8 @@
 // Fecha de estreno oficial de Avengers: Doomsday
-const releaseDate = new Date('December 17, 2026 17:00:00').getTime();
+const releaseDate = new Date('2026-12-17T17:00:00').getTime();
 
 // Usamos una fecha pasada como ancla (ej: Octubre 1, 2026) para que haya una progresión de brillo gradual
-const startDate = new Date('October 1, 2026 00:00:00').getTime();
+const startDate = new Date('2026-10-01T00:00:00').getTime();
 const totalDuration = releaseDate - startDate;
 
 function setupBlock(id, numDigits) {
